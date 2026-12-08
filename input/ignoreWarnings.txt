@@ -13,9 +13,9 @@ Unable to check if http://hl7.org/fhir/us/consent-management/ValueSet/LOINCConse
 # 04 - Messages due to definitions from the base spec or US Core or IHE guides
 Reference to deprecated ValueSet http://hl7.org/fhir/5.0/ValueSet/jurisdiction|5.0.0
 The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
-The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.0 is deprecated with the note: 'Use additionalBinding extension or element instead'
+The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 Reference to experimental CodeSystem http://terminology.hl7.org/CodeSystem/extra-security-role-type|1.0.1
-The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.0 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
 Reference to draft CodeSystem http://hl7.org/fhir/consent-state-codes|4.0.1
 Reference to draft CodeSystem http://hl7.org/fhir/consent-state-codes|4.0.1 from active ValueSet http://hl7.org/fhir/us/consent-management/ValueSet/FASTConsentStatuses|1.0.0
 
@@ -102,3 +102,7 @@ ValueSet 'http://hl7.org/fhir/ValueSet/subscription-notification-type' not found
 
 # 14 - Auto-generated Requirements object has an extension that the publisher can't find.  Conformance table is still generated correctly.  See https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Error.20with.20auto-created.20narrative.20Requirements.20object/with/639889998
 Extension url 'http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key' is not valid (invalid Version '6.0')
+
+# 15 - We have multiple PlantUML diagrams on this page and the PlantUML processing is creating diagram links with the same ID.
+The html source has duplicate element ids: msg1,msg2,msg3,msg4,msg5,part1-head,part1-lifeline,part1-tail,part2-head,part2-lifeline,part2-tail. An id must be unique in a page - a link to one of these is ambiguous, and it is invalid HTML
+

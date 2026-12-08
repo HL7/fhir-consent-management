@@ -5,8 +5,5 @@ Thumbs.db
 /output
 /temp
 /template
-_genonce.sh
-_genonce.bat
-_gencontinuous.sh
-_gencontinuous.bat
-
+_build.sh
+_build.bat

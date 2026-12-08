@@ -5,7 +5,7 @@ This repository contains the materials to build the [FHIR at Scale Taskforce (FA
 
 The implementation guide is built with the [FHIR IG Publishing Tool](https://confluence.hl7.org/spaces/FHIR/pages/175618322/IG+Publisher+CLI).
 
-Materials for this IG are being developed by the HL7 FHIR at Scale Taskforce (FAST) Accelerator in collaboration with the HL7 Community-Based Care and Privacy (CBCP) Work Group.
+Materials for this IG are being developed by the HL7 FHIR at Scale Taskforce (FAST) Accelerator in collaboration with the HL7 Security Work Group.
 
 ## To Build
 Follow the [Installation](https://confluence.hl7.org/spaces/FHIR/pages/175618322/IG+Publisher+CLI#IGPublisherCLI-Installation) and [Basic Operation](https://confluence.hl7.org/spaces/FHIR/pages/175618322/IG+Publisher+CLI#IGPublisherCLI-BasicOperation) instructions on the HL7 Confluence site.

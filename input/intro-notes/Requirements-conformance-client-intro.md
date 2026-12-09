@@ -79,7 +79,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Related Requirement:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-535">535:&nbsp;Requirements-structure-definitions-client-consent-server.html#requirement-535</a>
+<b>Related Requirement:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-535">535:&nbsp;Requirements-structure-definitions-client-admin-service.html#requirement-535</a>
 </p>
 </div>
 </div>

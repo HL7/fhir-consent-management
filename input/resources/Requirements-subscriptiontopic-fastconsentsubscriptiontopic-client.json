@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "subscription-topics-client",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/subscription-topics-client",
+  "id" : "subscriptiontopic-fastconsentsubscriptiontopic-client",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/subscriptiontopic-fastconsentsubscriptiontopic-client",
   "name" : "SubscriptionTopicsClient",
   "title" : "Subscription Topics Client",
   "status" : "active",
@@ -42,7 +42,7 @@
     "conditionality" : false,
     "requirement" : "Consent Client SHALL support Consent notification filter by actor identifier<br/><br/>Basing this on the definition in the topic and the fact that it is Must Support",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/SubscriptionTopic-FASTConsentSubscriptionTopic.json.html#:~:text=%22description%22%20%3A%20%22The%20identifier%20of%20one%20of%20the%20actors%20that%20is%20controlled%20by%20a%20consent.%22%2C%0A%20%20%20%20%20%20%22filterParameter%22%20%3A%20%22actor%22%2C%0A%20%20%20%20%20%20%22filterDefinition%22%20%3A%20%22http%3A//hl7.org/fhir/SearchParameter/Consent%2Dactor%22%2C%0A%20%20%20%20%20%20%22comparator%22%20%3A%20%5B%0A%20%20%20%20%20%20%20%20%22eq%22%0A%20%20%20%20%20%20%5D%2C%0A%20%20%20%20%20%20%22modifier%22%20%3A%20%5B%0A%20%20%20%20%20%20%20%20%22identifier%22"]
   },
   {
@@ -52,7 +52,7 @@
     "conditionality" : false,
     "requirement" : "Consent Client SHALL support Consent notification filter by status<br/><br/>Basing this on the definition in the topic and the fact that it is Must Support",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/SubscriptionTopic-FASTConsentSubscriptionTopic.json.html#:~:text=%22description%22%20%3A%20%22The%20status%20of%20a%20consent.%22%2C%0A%20%20%20%20%20%20%22filterParameter%22%20%3A%20%22status%22%2C%0A%20%20%20%20%20%20%22filterDefinition%22%20%3A%20%22http%3A//hl7.org/fhir/SearchParameter/Consent%2Dstatus%22%2C%0A%20%20%20%20%20%20%22comparator%22%20%3A%20%5B%0A%20%20%20%20%20%20%20%20%22eq%22"]
   },
   {

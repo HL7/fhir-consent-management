@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "extended-operations-client-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/extended-operations-client-consent-server",
+  "id" : "extended-operations-client-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/extended-operations-client-admin-service",
   "name" : "ExtendedOperationsClientConsentServer",
   "title" : "Extended Operations Client Consent Server",
   "status" : "active",
@@ -17,7 +17,7 @@
   }],
   "description" : "Extended Operations Requirements for Client Consent Server",
   "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/client",
-  "http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "463",
     "label" : "requirement-463",
@@ -34,7 +34,7 @@
     "conditionality" : false,
     "requirement" : "The FileConsent operation is invoked as [base]/Consent/$fileConsent",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-463",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-463",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-file-consent.html#:~:text=URL%3A%20%5Bbase%5D/Consent/%24fileConsent"]
   },
   {
@@ -44,7 +44,7 @@
     "conditionality" : false,
     "requirement" : "The FileConsent operation input parameters SHALL conform to the FileConsentParameters profile<br/><br/>For the most part, I'm not going to trace to everything in StructDefs, because the FHIR validator will check these. We may revisit this decision.",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-463",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-463",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-file-consent.json.html#:~:text=%22inputProfile%22%20%3A%20%22http%3A//hl7.org/fhir/us/consent%2Dmanagement/StructureDefinition/fileConsentParameters%22"]
   },
   {
@@ -54,7 +54,7 @@
     "conditionality" : false,
     "requirement" : "The FileConsent operation \"consent\" input parameter SHALL be 1..1 and a Consent resource",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-463",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-463",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-file-consent.json.html#:~:text=%22name%22%20%3A%20%22consent%22%2C%0A%20%20%20%20%20%20%22use%22%20%3A%20%22in%22%2C%0A%20%20%20%20%20%20%22min%22%20%3A%201%2C%0A%20%20%20%20%20%20%22max%22%20%3A%20%221%22%2C%0A%20%20%20%20%20%20%22documentation%22%20%3A%20%22The%20Consent%20instance%20to%20file%20%28see%20Input%20Parameters%20Profile%20for%20conformance%29%22%2C%0A%20%20%20%20%20%20%22type%22%20%3A%20%22Consent%22"]
   },
   {
@@ -64,7 +64,7 @@
     "conditionality" : false,
     "requirement" : "The FileConsent operation \"document\" input parameter SHALL be 1..1 and any resource",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-463",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-463",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-file-consent.json.html#:~:text=%22name%22%20%3A%20%22document%22%2C%0A%20%20%20%20%20%20%22use%22%20%3A%20%22in%22%2C%0A%20%20%20%20%20%20%22min%22%20%3A%201%2C%0A%20%20%20%20%20%20%22max%22%20%3A%20%221%22%2C%0A%20%20%20%20%20%20%22documentation%22%20%3A%20%22Accompanying%20documentation%20for%20the%20Consent%20in%20the%20form%20of%20a%20DocumentReference%20or%20QuestionnaireResponse%20%28see%20Input%20Parameters%20Profile%20for%20conformance%29%22%2C%0A%20%20%20%20%20%20%22type%22%20%3A%20%22Resource%22"]
   },
   {
@@ -74,7 +74,7 @@
     "conditionality" : false,
     "requirement" : "The FileConsent operation \"return\" output parameter SHALL be 0..1 and be an OperationOutcome<br/><br/>Note no defined way to return Consent ID",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-463",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-463",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-file-consent.json.html#:~:text=%22name%22%20%3A%20%22return%22%2C%0A%20%20%20%20%20%20%22use%22%20%3A%20%22out%22%2C%0A%20%20%20%20%20%20%22min%22%20%3A%200%2C%0A%20%20%20%20%20%20%22max%22%20%3A%20%221%22%2C%0A%20%20%20%20%20%20%22documentation%22%20%3A%20%22Optional%20outcome%20of%20the%20operation%20call%22%2C%0A%20%20%20%20%20%20%22type%22%20%3A%20%22OperationOutcome%22"]
   },
   {
@@ -93,7 +93,7 @@
     "conditionality" : false,
     "requirement" : "The RevokeConsent operation is invoked as [base]/Consent/$revokeConsent",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-466",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-466",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-revoke-consent.html#:~:text=URL%3A%20%5Bbase%5D/Consent/%24revokeConsent"]
   },
   {
@@ -103,7 +103,7 @@
     "conditionality" : false,
     "requirement" : "The RevokeConsent operation input parameters SHALL conform to the RevokeConsentParameters profile",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-466",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-466",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-revoke-consent.json.html#:~:text=%22inputProfile%22%20%3A%20%22http%3A//hl7.org/fhir/us/consent%2Dmanagement/StructureDefinition/RevokeConsentParameters%22"]
   },
   {
@@ -113,7 +113,7 @@
     "conditionality" : false,
     "requirement" : "The RevokeConsent operation \"return\" output parameter SHALL be 0..1 and be an OperationOutcome",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-extended-operations-client-consent-server.html#requirement-466",
+    "parent" : "Requirements-extended-operations-client-admin-service.html#requirement-466",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/OperationDefinition-revoke-consent.json.html#:~:text=%22name%22%20%3A%20%22return%22%2C%0A%20%20%20%20%20%20%22use%22%20%3A%20%22out%22%2C%0A%20%20%20%20%20%20%22min%22%20%3A%200%2C%0A%20%20%20%20%20%20%22max%22%20%3A%20%221%22%2C%0A%20%20%20%20%20%20%22documentation%22%20%3A%20%22Optional%20outcome%20of%20the%20operation%20call%22%2C%0A%20%20%20%20%20%20%22type%22%20%3A%20%22OperationOutcome%22"]
   }]
 }

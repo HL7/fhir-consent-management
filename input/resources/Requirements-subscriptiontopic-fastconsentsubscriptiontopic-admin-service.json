@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "subscription-topics-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/subscription-topics-consent-server",
+  "id" : "subscriptiontopic-fastconsentsubscriptiontopic-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/subscriptiontopic-fastconsentsubscriptiontopic-admin-service",
   "name" : "SubscriptionTopicsConsentServer",
   "title" : "Subscription Topics Consent Server",
   "status" : "active",
@@ -16,7 +16,7 @@
     }]
   }],
   "description" : "Subscription Topics Requirements for Consent Server",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "1174",
     "label" : "requirement-1174",
@@ -24,7 +24,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support Consent notification triggers based on create and update<br/><br/>build: replaced requirement 1090",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/SubscriptionTopic-FASTConsentSubscriptionTopic.json.html#:~:text=%22resourceTrigger%22%20%3A%20%5B%0A%20%20%20%20%7B%0A%20%20%20%20%20%20%22description%22%20%3A%20%22When%20a%20consent%20record%20has%20been%20%27touched%27%20and%20needs%20to%20be%20distributed%20amongst%20interested%20parties.%22%2C%0A%20%20%20%20%20%20%22resource%22%20%3A%20%22http%3A//hl7.org/fhir/StructureDefinition/Consent%22%2C%0A%20%20%20%20%20%20%22supportedInteraction%22%20%3A%20%5B%0A%20%20%20%20%20%20%20%20%22create%22%2C%0A%20%20%20%20%20%20%20%20%22update%22"]
   },
   {
@@ -52,7 +52,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support Consent notification filter by actor identifier",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/SubscriptionTopic-FASTConsentSubscriptionTopic.json.html#:~:text=%22description%22%20%3A%20%22The%20identifier%20of%20one%20of%20the%20actors%20that%20is%20controlled%20by%20a%20consent.%22%2C%0A%20%20%20%20%20%20%22filterParameter%22%20%3A%20%22actor%22%2C%0A%20%20%20%20%20%20%22filterDefinition%22%20%3A%20%22http%3A//hl7.org/fhir/SearchParameter/Consent%2Dactor%22%2C%0A%20%20%20%20%20%20%22comparator%22%20%3A%20%5B%0A%20%20%20%20%20%20%20%20%22eq%22%0A%20%20%20%20%20%20%5D%2C%0A%20%20%20%20%20%20%22modifier%22%20%3A%20%5B%0A%20%20%20%20%20%20%20%20%22identifier%22"]
   },
   {
@@ -62,7 +62,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support Consent notification filter by status",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/SubscriptionTopic-FASTConsentSubscriptionTopic.json.html#:~:text=%22description%22%20%3A%20%22The%20status%20of%20a%20consent.%22%2C%0A%20%20%20%20%20%20%22filterParameter%22%20%3A%20%22status%22%2C%0A%20%20%20%20%20%20%22filterDefinition%22%20%3A%20%22http%3A//hl7.org/fhir/SearchParameter/Consent%2Dstatus%22%2C%0A%20%20%20%20%20%20%22comparator%22%20%3A%20%5B%0A%20%20%20%20%20%20%20%20%22eq%22"]
   },
   {
@@ -81,7 +81,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL trigger a notification for every Consent create, unless filtered out<br/><br/>This requirement is derived by the definition in the topic plus the actual behavior defined in R5 SubscriptionTopic (which is what's linked).",
     "derivedFrom" : "HL7 FHIR R5",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://hl7.org/fhir/subscriptiontopic.html#:~:text=Subscription%20Topics%20that%20include%20create,interaction%20is%20confirmed%20to%20apply."]
   },
   {
@@ -91,7 +91,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL trigger a notification for every Consent update, unless filtered out<br/><br/>This requirement is derived by the definition in the topic plus the actual behavior defined in R5 SubscriptionTopic (which is what's linked).",
     "derivedFrom" : "HL7 FHIR R5",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://hl7.org/fhir/subscriptiontopic.html#:~:text=Subscription%20Topics%20that%20include%20update,PUT%20with%20an%20identical%20resource%29."]
   }]
 }

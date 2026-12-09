@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "structure-definitions-client-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/structure-definitions-client-consent-server",
+  "id" : "structure-definitions-client-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/structure-definitions-client-admin-service",
   "name" : "StructureDefinitionsClientConsentServer",
   "title" : "Structure Definitions Client Consent Server",
   "status" : "active",
@@ -17,7 +17,7 @@
   }],
   "description" : "Structure Definitions Requirements for Client Consent Server",
   "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/client",
-  "http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "597",
     "label" : "requirement-597",
@@ -79,7 +79,7 @@
     "conditionality" : false,
     "requirement" : "The FileConsent operation \"consent\" input parameter SHALL be 1..1 and conform to the FASTConsent profile",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-464",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-464",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FileConsentParameters.html#:~:text=parameter%3Aconsent,1..1&text=Required%20Pattern%3A%20consent-,resource,FASTConsent,-A%20healthcare%20consumer%27s"]
   },
   {
@@ -89,7 +89,7 @@
     "conditionality" : false,
     "requirement" : "The FileConsent operation \"document\" input parameter SHALL be 1..1 and conform to either the us-core-questionnaireresponse or FASTDocumentReference profile",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-464",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-464",
     "reference" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FileConsentParameters.html#:~:text=parameter%3Adocument,1..1&text=Required%20Pattern%3A%20document-,resource,FASTDocumentReference%2C%20USCoreQuestionnaireResponseProfile,-A%20reference%20to"]
   },
   {

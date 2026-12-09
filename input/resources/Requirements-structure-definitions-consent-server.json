@@ -16,7 +16,7 @@
     }]
   }],
   "description" : "Structure Definitions Requirements for Consent Server",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "1030",
     "label" : "requirement-1030",
@@ -24,7 +24,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support Consent read",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-597",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-597",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FASTConsent.html#:~:text=SHALL%20support%20both%C2%A0read%20Consent%20by%20id"]
   },
   {
@@ -34,7 +34,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support FASTConsent search by _id",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-597",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-597",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FASTConsent.html#:~:text=Consent%20search%20using%20the%20_id%20search%20parameter"]
   },
   {
@@ -44,7 +44,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support Consent search by identifier",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-597",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-597",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FASTConsent.html#:~:text=SHALL%20support%20searching%20a%20consent%20by%20an%20identifier%20such%20as%20a%20CDA%20consent%20document%20using%20the%20identifier%20search%20parameter"]
   },
   {
@@ -54,7 +54,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support FASTConsent search by patient",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-597",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-597",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FASTConsent.html#:~:text=SHALL%20support%20searching%20a%20consent%20by%20a%20patient%20using%20the%20patient%20search%20parameter"]
   },
   {
@@ -64,7 +64,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support Consent search by the combination of the patient and status search parameters",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-597",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-597",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FASTConsent.html#:~:text=SHALL%20support%20searching%20using%20the%20combination%20of%20the%20patient%20and%20status%20search%20parameters"]
   },
   {
@@ -74,7 +74,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHOULD support Consent search by the combination of the patient and date search parameters",
     "derivedFrom" : "HL7 FAST Consent IG",
-    "parent" : "Requirements-structure-definitions-client-consent-server.html#requirement-597",
+    "parent" : "Requirements-structure-definitions-client-admin-service.html#requirement-597",
     "satisfiedBy" : ["https://build.fhir.org/ig/HL7/fhir-consent-management/en/StructureDefinition-FASTConsent.html#:~:text=SHOULD%20support%20searching%20using%20the%20combination%20of%20the%20patient%20and%20date%20search%20parameters"]
   },
   {
@@ -84,7 +84,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service SHALL support Consent notification filter combinations, and they combine as AND<br/><br/>Not sure if there is a more direct requirement somewhere that says this.",
     "derivedFrom" : "Subscriptions R5 Backport",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://hl7.org/fhir/uv/subscriptions-backport/STU1.1/StructureDefinition-backport-subscription-definitions.html#:~:text=When%20multiple%20filters%20are%20applied%2C%20evaluates%20to%20true%20if%20all%20the%20conditions%20are%20met%3B%20otherwise%20it%20returns%20false.%20%28i.e.%2C%20logical%20AND%29."]
   }]
 }

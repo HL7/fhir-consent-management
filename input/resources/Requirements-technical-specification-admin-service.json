@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "technical-specification-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/technical-specification-consent-server",
+  "id" : "technical-specification-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/technical-specification-admin-service",
   "name" : "TechnicalSpecificationConsentServer",
   "title" : "Technical Specification Consent Server",
   "status" : "active",
@@ -16,7 +16,7 @@
     }]
   }],
   "description" : "Technical Specification Requirements for Consent Server",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "69",
     "label" : "requirement-69",

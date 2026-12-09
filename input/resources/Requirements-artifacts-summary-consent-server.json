@@ -16,7 +16,7 @@
     }]
   }],
   "description" : "Artifacts Summary Requirements for Consent Server",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "1",
     "label" : "requirement-1",

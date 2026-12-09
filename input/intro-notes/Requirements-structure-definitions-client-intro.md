@@ -22,7 +22,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -39,7 +39,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -70,7 +70,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -87,7 +87,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -104,7 +104,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -121,7 +121,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -138,7 +138,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -155,7 +155,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -172,7 +172,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -189,7 +189,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -206,7 +206,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -223,7 +223,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHOULD</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-597">Requirements-structure-definitions-client-consent-server.html#requirement-597</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-597">Requirements-structure-definitions-client-admin-service.html#requirement-597</a>
 </p>
 </div>
 </div>
@@ -240,7 +240,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -257,7 +257,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -274,7 +274,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -291,7 +291,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -308,7 +308,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -325,7 +325,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -342,7 +342,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -359,7 +359,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-598">Requirements-structure-definitions-client-consent-server.html#requirement-598</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-598">Requirements-structure-definitions-client-admin-service.html#requirement-598</a>
 </p>
 </div>
 </div>
@@ -376,7 +376,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -393,7 +393,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -410,7 +410,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -427,7 +427,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -444,7 +444,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -461,7 +461,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -478,7 +478,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -495,7 +495,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -512,7 +512,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -529,7 +529,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -546,7 +546,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-599">Requirements-structure-definitions-client-consent-server.html#requirement-599</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-599">Requirements-structure-definitions-client-admin-service.html#requirement-599</a>
 </p>
 </div>
 </div>
@@ -563,7 +563,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-477">Requirements-structure-definitions-client-consent-server.html#requirement-477</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-477">Requirements-structure-definitions-client-admin-service.html#requirement-477</a>
 </p>
 <p>
 <b>Notes:</b>&nbsp;Since the client is the data source, they must be able to populate all filter criteria, as well as combinations.
@@ -583,7 +583,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-477">Requirements-structure-definitions-client-consent-server.html#requirement-477</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-477">Requirements-structure-definitions-client-admin-service.html#requirement-477</a>
 </p>
 </div>
 </div>
@@ -600,7 +600,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-consent-server.html#requirement-601">Requirements-structure-definitions-client-consent-server.html#requirement-601</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-structure-definitions-client-admin-service.html#requirement-601">Requirements-structure-definitions-client-admin-service.html#requirement-601</a>
 </p>
 </div>
 </div>
@@ -631,7 +631,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-subscription-topics-client-consent-server.html#requirement-596">Requirements-subscription-topics-client-consent-server.html#requirement-596</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596">Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596</a>
 </p>
 <p>
 <b>Notes:</b>&nbsp;Basing this on the definition in the topic and the fact that it is Must Support

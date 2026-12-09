@@ -7,12 +7,12 @@
   "status" : "active",
   "experimental" : false,
   "description" : "Conformance statements found throughout the narrative of the IG consolidated into this computable resource for traceability purposes",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server",
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service",
   "http://hl7.org/fhir/us/consent-management/ActorDefinition/client"],
   "_actor" : [{
     "extension" : [{
       "url" : "http://hl7.org/fhir/6.0/StructureDefinition/extension-Requirements.actor.key",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }]
   },
   {
@@ -24,7 +24,7 @@
   "statement" : [{
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "AE1",
     "conformance" : ["SHALL"],
@@ -34,7 +34,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "AE2",
     "conformance" : ["SHALL"],
@@ -44,7 +44,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "AE3",
     "conformance" : ["SHALL"],
@@ -64,7 +64,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "ID2",
     "conformance" : ["SHOULD"],
@@ -74,7 +74,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "ID3",
     "conformance" : ["SHOULD-NOT"],
@@ -84,7 +84,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "IN1",
     "conformance" : ["SHOULD"],
@@ -114,7 +114,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "MS-2",
     "conformance" : ["SHALL"],
@@ -128,7 +128,7 @@
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "MS-3",
     "conformance" : ["SHALL"],
@@ -138,7 +138,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "MS-4",
     "conformance" : ["SHALL"],
@@ -148,7 +148,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "MS-5",
     "conformance" : ["SHALL"],
@@ -158,7 +158,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "NR1",
     "conformance" : ["SHALL"],
@@ -172,7 +172,7 @@
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "NR2",
     "conformance" : ["SHALL"],
@@ -190,7 +190,7 @@
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "NR3",
     "conditionality" : true,
@@ -203,7 +203,7 @@
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "NR4",
     "conformance" : ["SHOULD"],
@@ -213,7 +213,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP1",
     "conformance" : ["SHALL"],
@@ -223,7 +223,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP2",
     "conformance" : ["SHALL"],
@@ -233,7 +233,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP3",
     "conformance" : ["SHALL"],
@@ -253,7 +253,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP5",
     "conformance" : ["SHALL"],
@@ -267,7 +267,7 @@
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP6",
     "conditionality" : true,
@@ -276,7 +276,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP7",
     "conformance" : ["SHALL"],
@@ -286,7 +286,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP8",
     "conformance" : ["SHALL"],
@@ -296,7 +296,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP9",
     "conformance" : ["SHALL"],
@@ -306,7 +306,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP10",
     "conformance" : ["MAY"],
@@ -316,7 +316,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP11",
     "conformance" : ["SHOULD"],
@@ -326,7 +326,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP12",
     "conformance" : ["SHALL"],
@@ -360,7 +360,7 @@
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP15",
     "conformance" : ["SHOULD-NOT"],
@@ -370,7 +370,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP16",
     "conformance" : ["SHOULD"],
@@ -384,7 +384,7 @@
     },
     {
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP17",
     "conformance" : ["SHOULD"],
@@ -394,7 +394,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP18",
     "conformance" : ["SHALL"],
@@ -404,7 +404,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP19",
     "conformance" : ["SHOULD"],
@@ -424,7 +424,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP21",
     "conformance" : ["SHALL"],
@@ -434,7 +434,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "OP22",
     "conformance" : ["SHOULD"],
@@ -444,7 +444,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SC-1",
     "conformance" : ["SHALL"],
@@ -454,7 +454,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SC-2",
     "conformance" : ["SHALL"],
@@ -464,7 +464,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SC-3",
     "conformance" : ["SHALL"],
@@ -474,7 +474,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SC-4",
     "conformance" : ["SHALL"],
@@ -484,7 +484,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SC-5",
     "conformance" : ["SHALL"],
@@ -494,7 +494,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SC-6",
     "conformance" : ["SHOULD"],
@@ -504,7 +504,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SC-7",
     "conformance" : ["SHOULD"],
@@ -524,7 +524,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SH1",
     "conformance" : ["SHOULD"],
@@ -534,7 +534,7 @@
   {
     "extension" : [{
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/requirements-statementactor",
-      "valueId" : "consent-server"
+      "valueId" : "admin-service"
     }],
     "key" : "SH2",
     "conformance" : ["SHALL"],

@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "components-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/components-consent-server",
+  "id" : "components-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/components-admin-service",
   "name" : "ComponentsConsentServer",
   "title" : "Components Consent Server",
   "status" : "active",
@@ -16,7 +16,7 @@
     }]
   }],
   "description" : "Components Requirements for Consent Server",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "565",
     "label" : "requirement-565",
@@ -33,7 +33,7 @@
     "conditionality" : false,
     "requirement" : "Consent Administration Service MAY support Consent notification filters by search parameters not listed by FASTConsentSubscriptionTopic<br/><br/>Not going to test just yet",
     "derivedFrom" : "Subscriptions R5 Backport",
-    "parent" : "Requirements-subscription-topics-client-consent-server.html#requirement-596",
+    "parent" : "Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596",
     "satisfiedBy" : ["https://hl7.org/fhir/uv/subscriptions-backport/STU1.1/components.html#:~:text=A%20server%20MAY%20support,parameters%20for%20best%20interoperability."]
   }]
 }

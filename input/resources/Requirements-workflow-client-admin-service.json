@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "workflow-client-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/workflow-client-consent-server",
+  "id" : "workflow-client-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/workflow-client-admin-service",
   "name" : "WorkflowClientConsentServer",
   "title" : "Workflow Client Consent Server",
   "status" : "active",
@@ -17,7 +17,7 @@
   }],
   "description" : "Workflow Requirements for Client Consent Server",
   "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/client",
-  "http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "541",
     "label" : "requirement-541",

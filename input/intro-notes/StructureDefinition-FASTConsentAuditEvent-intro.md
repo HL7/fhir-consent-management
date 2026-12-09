@@ -2,9 +2,9 @@ This profile is based on the [IHE Basic Audit Log Patterns (BALP)](https://profi
 
 ### When to Create This Event
 
-§AE1?^consent-server:A FAST Consent Audit Event **SHALL** be created by the system that evaluates a Consent resource to determine whether a request to access patient information should be permitted or denied.§ This system is acting as a Policy Decision Point (PDP) in the access control framework.
+§AE1?^admin-service:A FAST Consent Audit Event **SHALL** be created by the system that evaluates a Consent resource to determine whether a request to access patient information should be permitted or denied.§ This system is acting as a Policy Decision Point (PDP) in the access control framework.
 
-§AE2?^consent-server:The event **SHALL** be created regardless of whether the authorization decision was a permit or a deny.§ Both outcomes represent a completed consent evaluation and must be recorded to give patients a complete picture of how their consent has been used. The event is persisted by POSTing it to the `AuditEvent` endpoint of the consent administration service or another ATNA-compliant audit repository.
+§AE2?^admin-service:The event **SHALL** be created regardless of whether the authorization decision was a permit or a deny.§ Both outcomes represent a completed consent evaluation and must be recorded to give patients a complete picture of how their consent has been used. The event is persisted by POSTing it to the `AuditEvent` endpoint of the consent administration service or another ATNA-compliant audit repository.
 
 This profile applies exclusively to **authorization decision events** — cases where a Consent resource was consulted to make an access control decision. It does not apply to disclosure events (cases where health information was actually shared following a permit decision). For disclosure events, use [IHE Basic Audit Log Patterns (BALP)](https://profiles.ihe.net/ITI/BALP/) patterns directly, without this profile.
 
@@ -40,4 +40,4 @@ To determine whether a consent permit or deny decision was made, examine the `Au
 
 ### Referencing External Participants
 
-Since a FHIR reference can contain a RESTful id to a patient, organization, practitioner, or related person, and those RESTful ids may not be useful once an Audit Event instance has propogated to other consent servers, this guide requires that §AE3?^consent-server:an external identifier for those participants **SHALL** be populated.§  The RESTful id can also be sent but it is not necessary since the mandatory identifier conveys the identity of the participant.  The FHIR additionalIdentifier extension is also included in the Reference to allow for multiple identifiers for participants to be conveyed.
+Since a FHIR reference can contain a RESTful id to a patient, organization, practitioner, or related person, and those RESTful ids may not be useful once an Audit Event instance has propogated to other consent servers, this guide requires that §AE3?^admin-service:an external identifier for those participants **SHALL** be populated.§  The RESTful id can also be sent but it is not necessary since the mandatory identifier conveys the identity of the participant.  The FHIR additionalIdentifier extension is also included in the Reference to allow for multiple identifiers for participants to be conveyed.

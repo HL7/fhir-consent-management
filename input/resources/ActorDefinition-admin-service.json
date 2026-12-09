@@ -1,7 +1,7 @@
 {
   "resourceType" : "ActorDefinition",
-  "id" : "consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server",
+  "id" : "admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service",
   "name" : "ConsentServer",
   "title" : "Consent Server",
   "status" : "active",

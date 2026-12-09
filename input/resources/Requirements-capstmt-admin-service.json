@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "capstmt-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/capstmt-consent-server",
+  "id" : "capstmt-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/capstmt-admin-service",
   "name" : "CapStmtConsentServer",
   "title" : "CapStmt Consent Server",
   "status" : "active",
@@ -16,7 +16,7 @@
     }]
   }],
   "description" : "CapStmt Requirements for Consent Server",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "2",
     "label" : "requirement-2",

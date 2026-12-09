@@ -2,7 +2,7 @@
 <p>These requirements apply to the following actors: </p>
 <ul>
 <li><b><a href="ActorDefinition-client.html">Client</a></b>&nbsp;An application or product that implements the Client.</li>
-<li><b><a href="ActorDefinition-consent-server.html">Consent Server</a></b>&nbsp;An application or product that implements the Consent Server.</li>
+<li><b><a href="ActorDefinition-admin-service.html">Consent Server</a></b>&nbsp;An application or product that implements the Consent Server.</li>
 </ul>
 
 ### Requirements Statement List
@@ -40,7 +40,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-463">Requirements-extended-operations-client-consent-server.html#requirement-463</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-463">Requirements-extended-operations-client-admin-service.html#requirement-463</a>
 </p>
 </div>
 </div>
@@ -57,7 +57,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-463">Requirements-extended-operations-client-consent-server.html#requirement-463</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-463">Requirements-extended-operations-client-admin-service.html#requirement-463</a>
 </p>
 <p>
 <b>Notes:</b>&nbsp;For the most part, I'm not going to trace to everything in StructDefs, because the FHIR validator will check these. We may revisit this decision.
@@ -77,7 +77,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-463">Requirements-extended-operations-client-consent-server.html#requirement-463</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-463">Requirements-extended-operations-client-admin-service.html#requirement-463</a>
 </p>
 </div>
 </div>
@@ -94,7 +94,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-463">Requirements-extended-operations-client-consent-server.html#requirement-463</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-463">Requirements-extended-operations-client-admin-service.html#requirement-463</a>
 </p>
 </div>
 </div>
@@ -111,7 +111,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-463">Requirements-extended-operations-client-consent-server.html#requirement-463</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-463">Requirements-extended-operations-client-admin-service.html#requirement-463</a>
 </p>
 <p>
 <b>Notes:</b>&nbsp;Note no defined way to return Consent ID
@@ -148,7 +148,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-466">Requirements-extended-operations-client-consent-server.html#requirement-466</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-466">Requirements-extended-operations-client-admin-service.html#requirement-466</a>
 </p>
 </div>
 </div>
@@ -165,7 +165,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-466">Requirements-extended-operations-client-consent-server.html#requirement-466</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-466">Requirements-extended-operations-client-admin-service.html#requirement-466</a>
 </p>
 </div>
 </div>
@@ -182,7 +182,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-consent-server.html#requirement-466">Requirements-extended-operations-client-consent-server.html#requirement-466</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-extended-operations-client-admin-service.html#requirement-466">Requirements-extended-operations-client-admin-service.html#requirement-466</a>
 </p>
 </div>
 </div>

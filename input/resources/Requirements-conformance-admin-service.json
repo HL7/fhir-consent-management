@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "conformance-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/conformance-consent-server",
+  "id" : "conformance-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/conformance-admin-service",
   "name" : "ConformanceConsentServer",
   "title" : "Conformance Consent Server",
   "status" : "active",
@@ -16,7 +16,7 @@
     }]
   }],
   "description" : "Conformance Requirements for Consent Server",
-  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "496",
     "label" : "requirement-496",

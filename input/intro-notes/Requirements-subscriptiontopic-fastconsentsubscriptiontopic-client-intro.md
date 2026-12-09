@@ -50,7 +50,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-subscription-topics-client-consent-server.html#requirement-596">Requirements-subscription-topics-client-consent-server.html#requirement-596</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596">Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596</a>
 </p>
 <p>
 <b>Notes:</b>&nbsp;Basing this on the definition in the topic and the fact that it is Must Support
@@ -70,7 +70,7 @@
 </p>
 <p><b>Conformance:</b>&nbsp;SHALL</p>
 <p>
-<b>Parent:</b>&nbsp;<a href="Requirements-subscription-topics-client-consent-server.html#requirement-596">Requirements-subscription-topics-client-consent-server.html#requirement-596</a>
+<b>Parent:</b>&nbsp;<a href="Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596">Requirements-subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser.html#requirement-596</a>
 </p>
 <p>
 <b>Notes:</b>&nbsp;Basing this on the definition in the topic and the fact that it is Must Support

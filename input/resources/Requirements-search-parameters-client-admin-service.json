@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "search-parameters-client-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/search-parameters-client-consent-server",
+  "id" : "search-parameters-client-admin-service",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/search-parameters-client-admin-service",
   "name" : "SearchParametersClientConsentServer",
   "title" : "Search Parameters Client Consent Server",
   "status" : "active",
@@ -17,7 +17,7 @@
   }],
   "description" : "Search Parameters Requirements for Client Consent Server",
   "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/client",
-  "http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "472",
     "label" : "requirement-472",

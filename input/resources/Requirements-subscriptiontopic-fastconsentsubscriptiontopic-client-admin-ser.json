@@ -1,7 +1,7 @@
 {
   "resourceType" : "Requirements",
-  "id" : "subscription-topics-client-consent-server",
-  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/subscription-topics-client-consent-server",
+  "id" : "subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser",
+  "url" : "http://hl7.org/fhir/us/consent-management/Requirements/subscriptiontopic-fastconsentsubscriptiontopic-client-admin-ser",
   "name" : "SubscriptionTopicsClientConsentServer",
   "title" : "Subscription Topics Client Consent Server",
   "status" : "active",
@@ -17,7 +17,7 @@
   }],
   "description" : "Subscription Topics Requirements for Client Consent Server",
   "actor" : ["http://hl7.org/fhir/us/consent-management/ActorDefinition/client",
-  "http://hl7.org/fhir/us/consent-management/ActorDefinition/consent-server"],
+  "http://hl7.org/fhir/us/consent-management/ActorDefinition/admin-service"],
   "statement" : [{
     "key" : "596",
     "label" : "requirement-596",
